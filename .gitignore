@@ -1,0 +1,9 @@
+# Real settings and secrets
+config.php
+.env
+
+# OS / editor files
+Thumbs.db
+.DS_Store
+.vscode/
+.idea/
